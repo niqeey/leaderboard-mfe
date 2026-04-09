@@ -1,0 +1,9 @@
+Place your logo.png file in this directory (public folder).
+
+The logo should be:
+- Named: logo.png
+- Recommended size: 200x60 pixels (width x height)
+- Format: PNG with transparent background
+- Style: Professional sports timing theme matching ChampionChip blue colors
+
+Once you add the logo.png file, the leaderboard will display it automatically.

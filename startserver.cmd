@@ -1,0 +1,3 @@
+@echo off
+echo Starting Leaderboard MFE Server on port 7705...
+node server.js
